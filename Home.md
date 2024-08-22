@@ -1,5 +1,7 @@
 - [[Getting Started]]
 - [[Main Window]]
+    - [[Settings]]
 - [[Graph Editor]]
+    - [[Nodes]]
 - [[Thumbnail Editor]]
 - [[Queue Status & Logs]]
