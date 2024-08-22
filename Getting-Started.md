@@ -1,7 +1,7 @@
 On your first launch, you will be greeted with an empty window
 ![Screenshot 2024-08-22 135029 Labeled](https://github.com/user-attachments/assets/ef95a07f-75e5-47fc-927d-bc359e86586c)
 
-1. **Media Library**: This list will show you all media files contained in the recording directory (which needs to be configured) and their parts
+1. **Media Library**: This list will show you all media files contained in the recording directory (which needs to be configured) and their clips
 2. **Live-Preview**: This area will show a live preview of the video
 3. **Timeline**: This area contains transport controls, a timeline overview and a zoomed version of the timeline for fine nagivation
 4. **Queue**: This list will show you all the queued tasks
@@ -40,24 +40,24 @@ Now save your graph and close the editor.
 
 Head back to the settings and select your newly created graph as the default processing graph.
 
-## Media Parts
-A graph does not act on the whole video, but on a selection. To create a media part, navigate to your starting point in the timeline and press `I` (like In) or `↦`. To select an end point, navigate and press `O` (like Out) or `↤`.
+## Media Clips
+A graph does not act on the whole video, but on a selection. To create a media clip, navigate to your starting point in the timeline and press `I` (like In) or `↦`. To select an end point, navigate and press `O` (like Out) or `↤`.
 
 ![image](https://github.com/user-attachments/assets/1df9f4d6-46ec-454d-9b91-50f6ab9a148f)
 
-To confirm your selection, press `Enter` or the bookmark-button. A new window will show, where you can give this part a name and color for easier recognition. The Processing Graph is prefilled with the default graph we set earlier. When you hit apply, the part will be created and added to the queue.
+To confirm your selection, press `Enter` or the bookmark-button. A new window will show, where you can give this clip a name and color for easier recognition. The Processing Graph is prefilled with the default graph we set earlier. When you hit apply, the clip will be created and added to the queue.
 
 ![image](https://github.com/user-attachments/assets/997f44cf-98d7-461d-b32a-53fcd1007668)
 
-The media list will now also show the media part
+The media list will now also show the media clip
 
 ![image](https://github.com/user-attachments/assets/64e5c4e2-aad1-46f3-96ec-9b375bebfc28)
 
-When you click on a media part, your playhead will skip to the beginning of that part. With a right-click, you can edit, delete or add the part to the queue. When you hover over the part in the detailed timeline, a green outline will be shown. To move a part, hold right click in the detailed timeline. The green outline will show you, which part you are moving (either beginning, end, or the whole part).
+When you click on a media clip, your playhead will skip to the beginning of that clip. With a right-click, you can edit, delete or add the clip to the queue. When you hover over the clip in the detailed timeline, a green outline will be shown. To move a clip, hold right click in the detailed timeline. The green outline will show you, which clip you are moving (either beginning, end, or the whole clip).
 
 ![image](https://github.com/user-attachments/assets/4f999e4c-6ff6-4eef-aad5-7c11a6d384bf)
 
-You can also edit the part by clicking the part header in the small timeline.
+You can also edit the clip by clicking the clip header in the small timeline.
 
 ## Processing
 To start processing, hit `Start` in the Queue-Area. A new window will open showing you the progress.
