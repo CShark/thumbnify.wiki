@@ -48,6 +48,9 @@ From left to right:
 ### Upper Timeline
 This timeline gives you an overview. It contains the whole playback time and allows for fast seeking. Each media clip has a solid colored head on this timeline. Clicking this head will reveal the same actions as right clicking the clip in the media list.
 
+![image](https://github.com/user-attachments/assets/96d8a6ab-5972-418e-b2df-88d85ffb616b)
+
+
 ### Lower timeline
 This is a more detailed timeline. You can scrub through the media using your left mouse button. You can move media clips using your right mouse button, if it is highlighted green.
 
