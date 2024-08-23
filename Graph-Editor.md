@@ -29,4 +29,16 @@ Some Parameters can be edited directly inside the graph, others need to be bound
 
 ![image](https://github.com/user-attachments/assets/e18ebd83-0085-419d-a9f2-4564e1b8e76e)
 
+## Parameters
+Parameters are only used for clip-bound graphs. They are configured in the Parameter panel and will appear in the mediapart-node as additional outputs. They will also appear when creating a new clip and are additional parameters that can be fed into the graph.
 
+![image](https://github.com/user-attachments/assets/acc31b19-5567-4019-bf34-2e2e49aef883)
+
+To add a new parameter, click the `+`-button. Currently only strings, dates and thumbnails are supported as graph parameters. You can then set a default value for each parameter.
+
+With this feature you can e.g. have a default thumbnail for a processing graph but make it easily adjustable if the need should arise.
+
+## Run Graph
+You can also do a testrun of your graph to check if it works as expected using the green play button. If you have a non-bound graph, the graph will run directly without further user input.
+
+If you have a mediapart-node, a window will appear similar to the create clip dialog in the main window. It will prompt you for all parameters and an input video file. The only difference between the testrun and the normal run is, that the video will not be cut but instead directly fed into the video output of the node.
