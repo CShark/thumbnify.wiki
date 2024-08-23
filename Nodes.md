@@ -103,6 +103,7 @@ To enable the youtube-nodes, you'll need a `client_secret.json`. To get this fil
 Notes:
 - By default, the OAuth Consent Screen App has the status `testing`. In this state, refresh tokens are only valid for 7 days, compared to indefinitely for the `production` status
 - When authorizing for an app while in testing, there will be a big warning that this app is not trusted.
+- You _can_ manage multiple youtube channels, but it is advised to put the OAuth-Screen into the `production`-status, because when reauthenticating there will be no indicator for which account this reauthentication is meant to happen.
 
 ## Upload Video
 ![image](https://github.com/user-attachments/assets/7f21f876-6369-4b04-96dc-4f1f628005bb)
